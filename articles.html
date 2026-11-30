@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles | Valentyn Shumakher</title>
+<meta name="description" content="Short pieces by Valentyn Shumakher on product, AI in real work and what actually ships.">
+<link rel="canonical" href="https://valentynshum.com/articles.html">
+<style>
+@font-face{font-family:"Geist";src:url("fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#222;--grey:#767676;--line:rgba(0,0,0,.14);--gold:#a3844c;--side:clamp(20px,4.2vw,80px)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Geist",ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 var(--side);border-bottom:1px solid var(--line);font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:.02em}
+.top a{text-decoration:none}
+.top nav{display:flex;gap:26px}
+.top nav a:hover,.back:hover{color:var(--gold)}
+main{max-width:1080px;margin:0 auto;padding:clamp(48px,6vw,96px) var(--side) 120px}
+.meta{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--grey)}
+h1{font-weight:500;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;margin:14px 0 0}
+footer{padding:28px var(--side);border-top:1px solid var(--line);font-size:13px;color:var(--grey);display:flex;justify-content:space-between}
+
+h1{font-size:clamp(48px,8vw,128px)}
+.lead{margin-top:22px;font-size:clamp(17px,1.3vw,20px);font-weight:500;max-width:44ch}
+ol{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:140px minmax(0,1fr) 120px 40px;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.row .d,.row .c{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--grey)}
+.row .t{font-weight:500;text-transform:uppercase;font-size:clamp(20px,1.8vw,28px);line-height:1.15;letter-spacing:-.01em}
+a.row:hover .t,a.row:hover .ar{color:var(--gold)}
+.row .ar{text-align:right;font-size:20px;transition:transform .4s}
+a.row:hover .ar{transform:translateX(4px)}
+.row.soon .t{color:#9a9a9a}
+@media (max-width:700px){.row{grid-template-columns:1fr;gap:6px}.row .ar,.row .c{display:none}}
+@media (max-width:640px){.top{height:auto;min-height:64px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap;gap:10px}.top nav{gap:16px;font-size:12px}}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html">Valentyn Shumakher</a><nav><a href="articles.html">Articles</a><a href="index.html#about">About</a><a href="https://calendly.com/valentynshum" target="_blank" rel="noopener">Book a call</a></nav></header>
+<main>
+  <p class="meta">Articles</p>
+  <h1>Notes from the work</h1>
+  <p class="lead">Short pieces on product, AI in real work and what actually ships.</p>
+  <ol>
+      <li><a class="row" href="articles/ai-usage-when-to-label.html"><span class="d">Nov 30, 2026</span><span class="t">AI usage: when to label and when not to</span><span class="c">Regulation</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="row" href="articles/the-part-ai-cant-do-for-you.html"><span class="d">Nov 24, 2026</span><span class="t">The part AI can&#x27;t do for you</span><span class="c">Essay</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><div class="row soon"><span class="d">Coming soon</span><span class="t">How much human input does AI content need?</span><span class="c">Process</span><span class="ar"></span></div></li>
+      </ol>
+</main>
+<footer><span>Valentyn Shumakher © 2026</span><a href="https://www.linkedin.com/in/valentyn-shumakher/" target="_blank" rel="noopener">LinkedIn</a></footer>
+<script src="editor.js"></script>
+</body>
+</html>

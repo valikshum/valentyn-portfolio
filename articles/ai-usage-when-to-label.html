@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI usage: when to label and when not to | Valentyn Shumakher</title>
+<meta name="description" content="What the EU AI Act asks of brands, three buckets for editing, enhancing and generating, and five real-looking examples.">
+<meta property="og:title" content="AI usage: when to label and when not to">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://valentynshum.com/articles/ai-usage-when-to-label.html">
+<style>
+@font-face{font-family:"Geist";src:url("../fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#222;--grey:#767676;--line:rgba(0,0,0,.14);--gold:#a3844c;--side:clamp(20px,4.2vw,80px)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Geist",ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 var(--side);border-bottom:1px solid var(--line);font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:.02em}
+.top a{text-decoration:none}
+.top nav{display:flex;gap:26px}
+.top nav a:hover,.back:hover{color:var(--gold)}
+main{max-width:1080px;margin:0 auto;padding:clamp(48px,6vw,96px) var(--side) 120px}
+.meta{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--grey)}
+h1{font-weight:500;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;margin:14px 0 0}
+footer{padding:28px var(--side);border-top:1px solid var(--line);font-size:13px;color:var(--grey);display:flex;justify-content:space-between}
+
+main{max-width:760px}
+.back{font-size:13px;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;color:var(--grey)}
+.meta{margin-top:44px;display:flex;gap:18px}
+h1{font-size:clamp(40px,5.6vw,80px)}
+.dek{margin:24px 0 0;font-size:clamp(18px,1.4vw,21px);line-height:1.5;font-weight:500}
+article{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
+.art-fig{margin:48px 0 8px;position:relative}
+.art-fig img{display:block;width:100%;height:auto}
+article h2{font-weight:500;text-transform:uppercase;font-size:16px;letter-spacing:.03em;margin:44px 0 12px}
+article p{font-size:18px;line-height:1.75;margin:0 0 20px}
+.next{margin-top:64px;padding-top:28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.next a{font-weight:500;text-transform:uppercase;font-size:14px;letter-spacing:.02em;text-decoration:none}
+.next a:hover{color:var(--gold)}
+article h3{font-weight:500;font-size:17px;margin:32px 0 10px}
+article ul{margin:0 0 20px;padding-left:1.2em}
+article li{font-size:18px;line-height:1.7;margin-bottom:8px}
+.tbl{overflow-x:auto;margin:8px 0 28px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border-top:1px solid var(--line)}
+thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--grey);font-weight:500}
+tbody th{font-weight:500;white-space:nowrap}
+.sources{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px !important;color:var(--grey)}
+@media (max-width:640px){
+  thead{display:none}
+  table,tbody,tr,th,td{display:block;width:100%}
+  tr{padding:14px 0;border-top:1px solid var(--line)}
+  th,td{border:0;padding:4px 0}
+  tbody th{font-size:16px;margin-bottom:6px}
+  td::before{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--grey)}
+  td:nth-of-type(1)::before{content:"What the AI did"}
+  td:nth-of-type(2)::before{content:"Examples";margin-top:8px}
+  td:nth-of-type(3)::before{content:"Label?";margin-top:8px}
+  .top nav{gap:16px}
+}
+@media (max-width:640px){.top{height:auto;min-height:64px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap;gap:10px}.top nav{gap:16px;font-size:12px}}
+</style>
+</head>
+<body>
+<header class="top"><a href="../index.html">Valentyn Shumakher</a><nav><a href="../articles.html">Articles</a><a href="../index.html#about">About</a><a href="https://calendly.com/valentynshum" target="_blank" rel="noopener">Book a call</a></nav></header>
+<main>
+  <a class="back" href="../articles.html">← All articles</a>
+  <p class="meta"><span>Regulation</span><time datetime="2026-11-30">Nov 30, 2026</time></p>
+  <h1>AI usage: when to label and when not to</h1>
+  <p class="dek">What the EU AI Act asks of brands, three buckets for editing, enhancing and generating, and five real-looking examples.</p>
+  <article>
+    <p>In product imagery, "we used AI" can mean almost anything. It can mean a model generated the whole scene, or that a tool fixed the white balance. For a long time nobody needed to say which.</p>
+    <p>That changed this year. Since August, Europe has rules about when AI content has to be disclosed, and the first question every brand team asks me is some version of "do we have to put a label on this?"</p>
+    <p>The honest answer is "it depends on what the AI actually did," which is annoying but true. So here's how I think about it, in plain language, with real-looking examples. I'm not a lawyer, and this isn't legal advice. Treat it as a map, and take the tricky cases to someone who is.</p>
+    <h2>What the EU actually asks for</h2>
+    <p>The rules sit in Article 50 of the EU AI Act, and they've applied since 2 August 2026. Two different people carry two different duties.</p>
+    <p>The companies that build generative tools (the Act calls them providers) have to mark what their tools produce in a machine-readable way, so software can later detect that it's AI-made. Under the Digital Omnibus deal, tools that were already on the market before August get until 2 December 2026 to do this. New tools had no grace period.</p>
+    <p>The brands and creators who publish the content (deployers) have to tell people, visibly, in two situations:</p>
+    <ul><li><b>Deepfakes.</b> Images, video or audio that resemble real people, objects, places or events and would falsely look authentic. The person or thing doesn't have to exist. A realistic face of someone who was never born counts. Intent doesn't matter either: "we weren't trying to fool anyone" isn't a defence.</li><li><b>Text on matters of public interest</b> that a person hasn't reviewed and taken editorial responsibility for.</li></ul>
+    <p>There are two escape hatches. The marking duty doesn't apply when AI only assists with standard editing and doesn't substantially change the input or what it means. And when content is clearly artistic, satirical or fictional, the disclosure can be light, done in a way that doesn't ruin the work.</p>
+    <p>The Commission has also published guidelines and a voluntary Code of Practice on marking and labelling, which spells out the how. Fines for breaking the transparency rules can reach €15 million or 3% of global turnover. In practice, the bigger risk for most brands is losing customers' trust.</p>
+    <h2>Editing, enhancing, generating</h2>
+    <p>The law talks about content that's "generated or manipulated" and about "standard editing." Those words are hard to apply on a Tuesday afternoon with a deadline, so I sort everything into three buckets. The buckets are mine, not the EU's, but they line up with how the rules work.</p>
+    <p>The question behind all three is the same: if someone saw the original capture next to the final version, would they feel misled?</p>
+    <div class="tbl"><table><thead><tr><th></th><th>What the AI did</th><th>Examples</th><th>Label?</th></tr></thead><tbody><tr><th scope="row">AI editing</th><td>Helped with work a retoucher or editor would do anyway. The content still shows the same thing.</td><td>Colour and exposure correction, noise reduction, straightening a horizon, cropping, removing dust from a packshot, translating a caption, cleaning up a transcript</td><td>Usually no</td></tr><tr><th scope="row">AI enhanced</th><td>Started from a real photo, video or recording, then added, removed or changed something that matters to what the viewer believes.</td><td>A sunset sky in a hotel photo taken on a grey day, a fuller head of lettuce in a salad shot, a fabric that looks thicker than it is, an extra product placed on a shelf</td><td>Often yes. It depends on whether the change could mislead</td></tr><tr><th scope="row">AI generated</th><td>Created the scene, person, voice or text from a prompt. There's no real capture underneath, or only a reference.</td><td>A synthetic model wearing a real jacket, a kitchen that doesn't exist, a cloned voiceover, a press release drafted by a chatbot</td><td>Yes, if it looks real. Lighter if it's obviously fantasy</td></tr></tbody></table></div>
+    <p>The middle bucket is where most of the real decisions happen. Generated content is easy to call, and so is basic editing. Enhanced content is a judgement call every time, because the same tool can do a harmless fix in one image and a misleading one in the next.</p>
+    <h2>How to mark it</h2>
+    <p>There are two layers, and they do different jobs.</p>
+    <p>The first is invisible. Most serious generation tools now embed metadata or a watermark in what they export, and the Code of Practice expects providers to combine more than one technique. Your job as the publisher is mostly not to destroy it. Re-saving through an old export preset, screenshotting, or running files through a compressor that strips metadata can wipe it. If your pipeline supports content credentials (the C2PA standard is the common one), keep them on.</p>
+    <p>The second is the label people actually see. A few rules I follow:</p>
+    <ul><li>Show it at first contact. On the image, at the start of the video, at the top of the article. A line on page 4 of the terms doesn't count.</li><li>Say what happened, in normal words. "AI-generated image" or "Background created with AI" is clearer than a vague "AI used."</li><li>Match the medium. Images get a small corner tag or a caption. Video gets an on-screen note at the start, and again in longer pieces. Audio gets a spoken line. Text gets a short note at the top or by the byline.</li><li>Use the EU icon if it fits your design. The Code points to a public EU icon or an equivalent label, so the icon is one option, not a requirement.</li><li>Keep a record. Note which tool touched which asset and what it changed. When legal asks, or a platform flags something, that log is what saves you.</li></ul>
+    <h2>Five examples</h2>
+    <h3>1. Restoring an old campaign scan</h3>
+    <p>A brand finds a 1990s campaign photo in its archive and wants it on a billboard. AI removes scratches, brings back the faded colours and upscales the file.</p>
+    <p>Bucket: AI editing. Verdict: no label. The photo shows the same people in the same place, just cleaner. Watch the upscaler, though. If it starts inventing new facial details or textures you can see, you've drifted into enhanced.</p>
+    <h3>2. The hotel with a better view</h3>
+    <p>A boutique hotel shoots its rooms on a grey day. The windows look out onto a car park, so AI swaps the view for the sea.</p>
+    <p>Bucket: AI enhanced. Verdict: label, something like "Window view edited with AI" on the image. Guests will book based on that view, so the edit changes what they believe about a real place. Honestly, I'd tell this client not to do it at all. A label doesn't make a misleading listing fine, and consumer protection law has its own opinions about that.</p>
+    <h3>3. A skincare ad with a model who doesn't exist</h3>
+    <p>The serum and its packaging are real, photographed in the studio. The woman applying it is fully generated, and she looks completely real.</p>
+    <p>Bucket: AI generated. Verdict: label. A realistic synthetic person is a deepfake under the Act even if she never existed. Put "AI-generated model" on the image itself and keep the tool's metadata in the file. If the serum's effect on her skin is also generated, think hard about whether the ad still tells the truth about the product.</p>
+    <h3>4. The founder's cloned voice</h3>
+    <p>A founder approves an AI clone of his voice for a product video, reading a script he never recorded.</p>
+    <p>Bucket: AI generated. Verdict: label. It's audio that sounds like a real person saying something they didn't say, which is exactly the case the rules were written for. His consent covers the use of his voice, but the audience still needs to know. Add a short spoken line at the start ("This voiceover was created with AI") and a matching caption.</p>
+    <h3>5. An AI-drafted article on new packaging rules</h3>
+    <p>A brand's newsletter explains an upcoming EU packaging regulation, and a chatbot wrote the first draft.</p>
+    <p>Bucket: AI generated text. Verdict: it depends on what happens next. Regulation explainers are arguably a matter of public interest, so if the draft goes out unedited, it needs a note at the top saying it was written with AI. If an editor checks the facts, rewrites it and takes responsibility for it, the text exception applies and no label is required. A quick spell-check doesn't count as editorial control. Product descriptions and captions usually fall outside this rule entirely.</p>
+    <h2>My rule of thumb</h2>
+    <p>If the AI changed how something looks, I ask whether a customer would decide differently knowing the truth. If they would, it gets a label, and sometimes it shouldn't be published at all. If it only made a true image cleaner, it doesn't need one.</p>
+    <p>I'm glad these rules exist, even though they make my work a bit slower. AI imagery is getting good enough that people can't tell anymore, and the only thing that keeps it useful for brands is that customers can still trust what they see.</p>
+    <p>The details are still settling. The Commission's guidelines are new, the Code of Practice is voluntary, and national authorities haven't tested much of this yet, so check with a lawyer before a big campaign.</p>
+    <p class="sources">Sources: <a href="https://artificialintelligenceact.eu/article/50/" target="_blank" rel="noopener">EU AI Act, Article 50</a> · <a href="https://digital-strategy.ec.europa.eu/policies/guidelines-transparency-ai-generated-content" target="_blank" rel="noopener">Commission guidelines on transparency of AI-generated content</a> · <a href="https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content" target="_blank" rel="noopener">Code of Practice on marking and labelling AI-generated content</a></p>
+  </article>
+  <div class="next"><a href="../articles.html">← All articles</a><a href="https://calendly.com/valentynshum" target="_blank" rel="noopener">Talk about this with me →</a></div>
+</main>
+<footer><span>Valentyn Shumakher © 2026</span><a href="https://www.linkedin.com/in/valentyn-shumakher/" target="_blank" rel="noopener">LinkedIn</a></footer>
+<script src="../editor.js"></script>
+</body>
+</html>
