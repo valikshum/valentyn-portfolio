@@ -165,7 +165,8 @@ h1,h2,h3,h4,p,figure{margin:0}
   .film video{animation:filmzoom linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
 }}
 @keyframes filmzoom{from{transform:scale(1.12)}to{transform:scale(1)}}
-@media (max-width:760px){.film{aspect-ratio:4/5;max-height:none}}
+@media (max-width:760px){.film{aspect-ratio:4/5;max-height:none}.film.hero-film{aspect-ratio:16/9}.hero-film video{animation:none!important;transform:none!important}}
+@media (max-width:760px){.drift p{white-space:normal!important;font-size:8.2vw!important;transform:none!important;animation:none!important;padding:0 20px}}
 
 /* Giant faint hashtag lines that drift in opposite directions as you scroll */
 .drift{padding:clamp(50px,7vw,110px) 0;overflow:hidden;background:var(--white)}
@@ -243,7 +244,8 @@ h1,h2,h3,h4,p,figure{margin:0}
 .approach .me{margin:24px 0 0}
 .approach .me img{width:100%;max-width:min(300px,36vh);height:auto;aspect-ratio:3/4;object-fit:contain;display:block}
 .approach .main{align-self:center}
-.approach .pillar{padding:20px 0 22px;grid-template-columns:1fr 1.5fr;gap:10px 6%}
+.approach .pillar{padding:20px 0 22px;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px 6%}
+@media (max-width:760px){.approach .pillar{grid-template-columns:1fr}}
 .approach .pillar h3{font-size:calc(1rem + .55vw);line-height:1.15}
 .approach .pillar p{font-size:15px;line-height:23px}
 .approach .stack-dd{margin-top:10px}
@@ -696,7 +698,7 @@ footer .social a:hover{border-color:rgba(255,255,255,.3);transform:translateY(-3
 </section>
 
 <!-- Full-width video. File: assets/hero-video.mp4 (16:9, muted, a few seconds to loop, ideally under 8 MB), or drop it in edit mode. -->
-<div class="film" data-film>
+<div class="film hero-film" data-film>
   <video data-vslot="assets/hero-video.mp4" src="assets/hero-video.mp4" muted loop playsinline preload="metadata" aria-label="Showreel of AI product imagery and video"></video>
   <div class="film-ph" aria-hidden="true"><span class="film-ph-t">Video</span></div>
 </div>
@@ -1419,7 +1421,7 @@ footer .social a:hover{border-color:rgba(255,255,255,.3);transform:translateY(-3
         <div class="stack-groups rv">
           <div><h4>Interfaces</h4><p>Node-based and application-level interfaces, written in Python and React</p></div>
           <div><h4>Backend</h4><p>Python, TypeScript, microservice architecture, asynchronous processing, API design</p></div>
-          <div><h4>Product and team leadership</h4><p>Amazon's Working Backwards with customer research at the centre, Lean methods for 0 to 1, and EOS (Traction) to run the team. Roadmap ownership, prioritisation, go-to-market, and hiring and managing a cross-functional engineering team.</p></div>
+          <div><h4>Product and team leadership</h4><p>Focused on 0 to 1 product development: Amazon's Working Backwards with customer research at the centre, Lean Startup build, measure, learn loops, Scrum and Kanban for delivery, and EOS (Traction) to run the team. Roadmap ownership, prioritisation, go-to-market, and hiring and managing a cross-functional engineering team.</p></div>
         </div>
       </div>
     </div>
